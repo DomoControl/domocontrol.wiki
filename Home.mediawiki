@@ -38,7 +38,8 @@ Il controllo dell'intero sistema tramite browser:
 * Comando dispositivi wireless su frequenze LPD (433 / 868 MHz) tramite RTX CC1101
 * Possibilità di collegare più schede IN / OUT in parallelo
 * Interfaccia multilingua
-[[https://github.com/lucasub/domocontrol/blob/master/doc/photo/functionality.png|frame|caption]]
+[[https://github.com/DomoControl/domocontrol/blob/master/doc/photo/functionality.png|frame|caption]]
+
 
 == Schema Elettrico ==
 [[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda.png|frame|caption]]
