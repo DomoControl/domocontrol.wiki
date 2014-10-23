@@ -30,6 +30,8 @@ Password: 123
 
 ## [Schemi elettrici e layout schede](schematics)
 
+## [Installazione](installation)
+
 **Se siete interessati a contribuire con codice e altro, scrivete a subluca@gmail.com **
 **Sono presente anche in irc #rpy-italia**
 
