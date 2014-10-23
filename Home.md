@@ -28,26 +28,7 @@ Password: 123
 
 [Pagine DomoControl](menu)
 
-## Schema Elettrico
-[[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda.png|frame|caption]]
-
-## Layout PCB
-[[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda-F_SilkS.png|frame|caption]]
-
-## Foto scheda
-[[https://github.com/lucasub/domocontrol/blob/master/doc/photo/scheda.jpg|frame|caption]]
-
-## Interfaccia grafica
-### Pagina di autenticazione
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Login_Page.png]]
-
-### Menu Status (che visualizza lo stato degli I/O)
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Pagina_Funzioni.png]]
-
-### Menu Setup
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Stato_pulsanti.png]]
-
-
+[Schemi elettrici e layout schede](schematics)
 
 **Se siete interessati a contribuire con codice e altro, scrivete a subluca@gmail.com **
 **Sono presente anche in irc #rpy-italia**
