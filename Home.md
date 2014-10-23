@@ -26,9 +26,9 @@ Le direcory principali:
 Username: luca
 Password: 123
 
-[Pagine DomoControl](menu)
+## [Pagine DomoControl](menu)
 
-[Schemi elettrici e layout schede](schematics)
+## [Schemi elettrici e layout schede](schematics)
 
 **Se siete interessati a contribuire con codice e altro, scrivete a subluca@gmail.com **
 **Sono presente anche in irc #rpy-italia**
