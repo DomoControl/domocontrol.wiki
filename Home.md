@@ -1,4 +1,4 @@
-= Welcome to the domocontrol wiki! =
+# Welcome to the domocontrol wiki!
 
 == Descrizione preliminare ==
 Questo è un progetto rilasciato con licenza GPLv3 è dovrebbe pernettere di comandare tutta la casa tramite:
