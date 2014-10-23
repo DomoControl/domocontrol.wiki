@@ -1,6 +1,6 @@
 # Welcome to the DomoControl project
 
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/status.png|frame|caption]]
+[[https://github.com/DomoControl/domocontrol/blob/master/doc/screenshot/status.png|frame|caption]]
 
 ## Descrizione preliminare
 Questo è un progetto rilasciato con licenza GPLv3 è dovrebbe permettere di gestire l'intera casa tramite:
