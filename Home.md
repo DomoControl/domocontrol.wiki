@@ -26,6 +26,8 @@ Le direcory principali:
 Username: luca
 Password: 123
 
+[Pagine DomoControl](menu)
+
 ## Schema Elettrico
 [[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda.png|frame|caption]]
 
