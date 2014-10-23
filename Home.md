@@ -1,75 +1,54 @@
-# Welcome to the domocontrol wiki!
+# Welcome to the DomoControl project
 
-== Descrizione preliminare ==
-Questo è un progetto rilasciato con licenza GPLv3 è dovrebbe pernettere di comandare tutta la casa tramite:
+## Descrizione preliminare
+Questo è un progetto rilasciato con licenza GPLv3 è dovrebbe permettere di gestire l'intera casa tramite:
 * interruttori ON/OFF - Timer - Ad orario
 * gestione di dispositivi wireless come dispositivi PIR / SMOKE
 * interruttori e comandi a distanza wireless
-* gestione temperature
+* gestione temperature, luminosità
+* allarmi PIR....
+
+Raspberry PI dovrebbe controllare tutte le schede connesse su I2C e RS485.
 
 [[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Stato_pulsanti.png|frame|caption]]
 
-== Linguaggio e directory ==
-Domocontrol fa uso di script in python (script.py) che si occupa della gestione di tutto il sistema (aggiornamento GPIO), di un file index.html che permette di visualizzare lo stato e la configurazione del sistema, db.sqlite (database) dove vengono memorizzate tutte le informazioni e lo stato del sistema.
+## Linguaggio e directory
+Domocontrol fa uso di script in python (script.py) che si occupa della gestione di tutto il sistema e di un file index.html scritto in Javascript e JQuery che permette di visualizzare lo stato e la configurazione del sistema, db.sqlite (database) dove vengono memorizzate tutte le informazioni.
 
 Le direcory principali:
 * script -> dove risiedono gli script in python
-* html -> file per gestire l'interfaccia grafica tramite html, javascript e jQuery
-* db -> dove è presente il database
+* html -> document root per gestire l'interfaccia grafica tramite html, javascript e jQuery
+* db -> dove è presente il database in formato sqlite
 * doc -> documentazione, schemi e altre informazioni
 
-== Demo ==
-Demo non disponibili al momento in quanto stiamo implementando il nuovo software per la gestione del nuovo PCB con 7 uscite e 8 ingressi.
+## Demo
+[Demo](http://my-tek.no-ip.org:8080)
+Username: luca
+Password: 123
 
-<strike>
-Quando in funzione, potete collegarvi all'indirizzo [http://my-tek.no-ip.org:8080]
-* Username: user
-* Password: user
-</strike>
-
-== Cosa dovrebbe fare ==
-
-* Poter comandare tutta la casa da remoto tramite sensori, attivatori e interruttori, oltre che ad azionare dispositivi automaticamente a seconda dell'ora o su eventi esterni tramite sensori di temperatura.....
-
-Il controllo dell'intero sistema tramite browser:
-* Visione dello stato in tempo reale degli ingressi / uscite
-* Configurazione e impostazione del sistema
-* Accesso tramite autorizzazione con privilegi
-* Comando dispositivi wireless su frequenze LPD (433 / 868 MHz) tramite RTX CC1101
-* Possibilità di collegare più schede IN / OUT in parallelo
-* Interfaccia multilingua
-[[https://github.com/DomoControl/domocontrol/blob/master/doc/photo/functionality.png|frame|caption]]
-
-
-== Schema Elettrico ==
+## Schema Elettrico
 [[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda.png|frame|caption]]
 
-== Layout PCB ==
+## Layout PCB
 [[https://github.com/lucasub/domocontrol/blob/master/doc/scheda/scheda-F_SilkS.png|frame|caption]]
 
-== Foto scheda ==
+## Foto scheda
 [[https://github.com/lucasub/domocontrol/blob/master/doc/photo/scheda.jpg|frame|caption]]
 
-== Interfaccia grafica ==
-=== Pagina di autenticazione ===
+## Interfaccia grafica
+### Pagina di autenticazione
 [[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Login_Page.png]]
 
-=== Pagina selezione funzioni ===
+### Menu Status (che visualizza lo stato degli I/O)
 [[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Pagina_Funzioni.png]]
 
-=== Stato DomoControl ===
+### Menu Setup
 [[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Stato_pulsanti.png]]
 
-=== Configurazione pulsanti ===
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Configurazione_uscite.png]]
 
-=== Aggiunta uscite non utilizzate ===
-[[https://github.com/lucasub/domocontrol/blob/master/doc/screenshot/Aggiunta_uscita.png]]
 
-----
-Se siete interessati a contribuire con codice e altro, scrivete a subluca@gmail.com 
-Sono presente anche in irc #rpy-italia
+**Se siete interessati a contribuire con codice e altro, scrivete a subluca@gmail.com **
+**Sono presente anche in irc #rpy-italia**
 
 Grazie
-
-
+Luca
