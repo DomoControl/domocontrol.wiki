@@ -32,7 +32,7 @@
 * Per maggiori [informazioni:]( https://code.google.com/p/webiopi/wiki/INSTALL)
 * Editare il file /etc/webiopi/config => `nano /etc/webiopi/config` e cambiare nella sezione
 `[SCRIPTS]`
-`myscript = /home/pi/domocontrol/python/script.py`
+`myscript = /home/pi/domocontrol/script/script.py`
 
 `[HTTP]`
 `enabled = true `
